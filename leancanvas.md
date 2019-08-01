@@ -1,6 +1,6 @@
 ppb_leancanvas_4_1 原本
 
-https://github.com/demi168/Lean-Canvas-prototype-PDF/blob/master/pdf/ppb_leancanvas_4_1.pdf
+https://github.com/daimyo-college/team_tamura_san/blob/master/binary_files/ppb_leancanvas_4_1.pdf
 
 ### 1.なぜお客様は喜んでくれる？
  - 課題
